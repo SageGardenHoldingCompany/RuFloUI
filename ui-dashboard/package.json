@@ -1,0 +1,41 @@
+{
+  "name": "@sagegarden/ui-dashboard",
+  "version": "0.1.0",
+  "description": "Plug-and-play React dashboard module library for multi-agent systems. Extracted from RuFloUI.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite examples/generic",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zustand": "^5.0.0",
+    "recharts": "^2.12.0",
+    "lucide-react": "^0.400.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^6.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "keywords": [
+    "multi-agent",
+    "dashboard",
+    "react",
+    "agent-monitoring",
+    "claude-flow",
+    "ai-orchestration"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sagegardenholdingcompany/UI-Dashboard.git"
+  }
+}
